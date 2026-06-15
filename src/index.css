@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* 
+  Reset font weights globally to remove any bolding ("font-bold", "font-extrabold", "font-black", "font-semibold").
+  All headers, labels, and text will look beautifully elegant, normal-weight or clean and light.
+*/
+*,
+*::before,
+*::after,
+h1, h2, h3, h4, h5, h6,
+strong, b, th,
+thead, label,
+button, span, p, td,
+a, input, select, textarea, div, li, ul, ol, section, article, header, footer, nav, aside {
+  font-weight: 400 !important;
+}
+
+[class*="font-bold"],
+[class*="font-semibold"],
+[class*="font-extrabold"],
+[class*="font-black"],
+[class*="font-medium"],
+[class*="font-medium"] *,
+[class*="font-bold"] *,
+[class*="font-semibold"] *,
+[class*="font-extrabold"] *,
+[class*="font-black"] * {
+  font-weight: 400 !important;
+}
