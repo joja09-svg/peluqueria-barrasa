@@ -1,10 +1,10 @@
 {
-  "projectId": "project-e3bcdbc3-178f-40a6-a42",
-  "appId": "1:7318340465:web:1bb35c96ed03cbbf156cd0",
-  "apiKey": "AIzaSyCVQIswkwiLPIQQNZMQgQJh72QMwIAlvqw",
-  "authDomain": "project-e3bcdbc3-178f-40a6-a42.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-44ea5daa-6634-4e22-bf5c-1420b941a106",
-  "storageBucket": "project-e3bcdbc3-178f-40a6-a42.firebasestorage.app",
-  "messagingSenderId": "7318340465",
-  "measurementId": ""
+  "projectId": "peluqueria-barrasa",
+  "appId": "1:39051778915:web:9452c35dba3b240cda1156",
+  "apiKey": "AIzaSyBoLQDMse4vrC6lJmRDT8aur4sY8XAIYKk",
+  "authDomain": "peluqueria-barrasa.firebaseapp.com",
+  "storageBucket": "peluqueria-barrasa.firebasestorage.app",
+  "messagingSenderId": "39051778915",
+  "measurementId": "G-3T5C7CN2KC",
+  "firestoreDatabaseId": "(default)"
 }
