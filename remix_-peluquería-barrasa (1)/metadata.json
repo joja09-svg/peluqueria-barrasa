@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Peluquería Barrasa",
+  "description": "Exclusivo back-office de Peluquería Barrasa. Gestión de citas mediante llamada telefónica sincronizada en tiempo real con iCloud para iPhone e iPad, respetando festivos nacionales y locales de Logroño.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
