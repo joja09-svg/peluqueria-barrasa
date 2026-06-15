@@ -1,0 +1,121 @@
+{
+  "entities": {
+    "Appointment": {
+      "title": "Appointment",
+      "description": "Cita de peluquería en Logroño",
+      "type": "object",
+      "properties": {
+        "clientName": {
+          "type": "string",
+          "description": "Nombre del cliente"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Teléfono de contacto"
+        },
+        "serviceId": {
+          "type": "string",
+          "description": "ID del servicio realizado"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de la cita en formato YYYY-MM-DD"
+        },
+        "time": {
+          "type": "string",
+          "description": "Hora de la cita en formato HH:MM"
+        },
+        "durationMin": {
+          "type": "number",
+          "description": "Duración estimada en minutos"
+        },
+        "price": {
+          "type": "number",
+          "description": "Precio del servicio contratado"
+        },
+        "stylistID": {
+          "type": "string",
+          "description": "ID del estilista asignado"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pendiente", "cobrada"],
+          "description": "Estado de cobro de la cita (pendiente o cobrada)"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Notas o comentarios adicionales de la cita"
+        }
+      },
+      "required": ["clientName", "phone", "serviceId", "date", "time", "durationMin", "price", "stylistID"]
+    },
+    "Sale": {
+      "title": "Sale",
+      "description": "Venta de productos o tratamientos de peluquería",
+      "type": "object",
+      "properties": {
+        "clientName": {
+          "type": "string",
+          "description": "Nombre del cliente"
+        },
+        "productName": {
+          "type": "string",
+          "description": "Nombre del producto o tratamiento"
+        },
+        "quantity": {
+          "type": "number",
+          "description": "Cantidad vendida"
+        },
+        "price": {
+          "type": "number",
+          "description": "Precio unitario"
+        },
+        "total": {
+          "type": "number",
+          "description": "Total (cantidad * precio)"
+        },
+        "date": {
+          "type": "string",
+          "format": "date",
+          "description": "Fecha de la venta YYYY-MM-DD"
+        },
+        "time": {
+          "type": "string",
+          "description": "Hora de la venta HH:MM"
+        }
+      },
+      "required": ["clientName", "productName", "quantity", "price", "total", "date", "time"]
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Cliente registrado de la peluquería",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Nombre completo del cliente"
+        },
+        "phone": {
+          "type": "string",
+          "description": "Teléfono de contacto"
+        }
+      },
+      "required": ["name", "phone"]
+    }
+  },
+  "firestore": {
+    "appointments/{appointmentId}": {
+      "schema": "Appointment",
+      "description": "Colección de citas en tiempo real para Peluquería Barrasa"
+    },
+    "sales/{saleId}": {
+      "schema": "Sale",
+      "description": "Colección de ventas en tiempo real para Peluquería Barrasa"
+    },
+    "clients/{clientId}": {
+      "schema": "Client",
+      "description": "Colección de clientes para Peluquería Barrasa"
+    }
+  }
+}
